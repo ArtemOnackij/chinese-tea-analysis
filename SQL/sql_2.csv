@@ -1,0 +1,137 @@
+"category","name_en","oxidation_level","oxidation_rank"
+Black Tea,Dianhong Gold Needle,0.95,1
+Black Tea,Jin Jun Mei (Golden Eyebrow),0.95,1
+Black Tea,Keemun (Qimen Black Tea),0.95,1
+Black Tea,Keemun Hao Ya,0.95,1
+Black Tea,Keemun Hongcha,0.95,1
+Black Tea,Yunnan Gold (Dianhong),0.95,1
+Black Tea,Zhengshan Xiaozhong (Lapsang Souchong),0.95,1
+Black Tea,Bailin Gongfu,0.95,1
+Black Tea,Hunan Black Tea,0.95,1
+Black Tea,Jiuqu Hongmei (Nine Bend Red Plum),0.95,1
+Black Tea,Keemun Maofeng,0.95,1
+Black Tea,Sichuan Gongfu Black,0.95,1
+Black Tea,Sichuan Hongya,0.95,1
+Black Tea,Tan Yang Gongfu,0.95,1
+Black Tea,Tanyang Gongfu,0.95,1
+Black Tea,Yin Jun Mei,0.95,1
+Black Tea,Yingde Black Tea,0.95,1
+Black Tea,Yingde Hong,0.95,1
+Black Tea,Yunnan Pure Bud,0.95,1
+Black Tea,Zhenghe Gongfu,0.95,1
+Dark Tea,Liu Bao Hei Cha,0.9,1
+Dark Tea,Fu Zhuan (Golden Flower Brick),0.85,2
+Dark Tea,Kang Zhuan,0.85,2
+Dark Tea,Sichuan Bian Cha,0.85,2
+Dark Tea,Gong Jian,0.82,3
+Dark Tea,Anhua Dark Tea,0.8,4
+Dark Tea,Qianliang Cha,0.8,4
+Dark Tea,Tian Jian,0.8,4
+Dark Tea,Hubei Qing Zhuan,0.75,5
+Green Tea,Dinggu Dafang,0.03,1
+Green Tea,Songluo,0.03,1
+Green Tea,Yunnan Green,0.03,1
+Green Tea,Anji Bai Cha (Anji White Tea),0.02,2
+Green Tea,Biluochun (Green Snail Spring),0.02,2
+Green Tea,Huangshan Maofeng,0.02,2
+Green Tea,Liu An Gua Pian (Melon Seed),0.02,2
+Green Tea,Shi Feng Longjing,0.02,2
+Green Tea,Taiping Houkui (Monkey King),0.02,2
+Green Tea,Xi Hu Longjing (Dragon Well),0.02,2
+Green Tea,Chunmee (Precious Eyebrow),0.02,2
+Green Tea,Duyun Maojian,0.02,2
+Green Tea,Enshi Yulu (Jade Dew),0.02,2
+Green Tea,Fujian Baihao,0.02,2
+Green Tea,Gougunao,0.02,2
+Green Tea,Gunpowder Green,0.02,2
+Green Tea,Guzhu Zisun,0.02,2
+Green Tea,Jinggang Cuilü,0.02,2
+Green Tea,Jingshan Xiangcha,0.02,2
+Green Tea,Kaihua Longding,0.02,2
+Green Tea,Lushan Yunwu (Cloud Mist),0.02,2
+Green Tea,Meijiawu Longjing,0.02,2
+Green Tea,Mengding Ganlu (Sweet Dew),0.02,2
+Green Tea,Tianmu Qingding,0.02,2
+Green Tea,Wuyuan Meicha,0.02,2
+Green Tea,Xinyang Maojian,0.02,2
+Green Tea,Zhu Ye Qing (Bamboo Leaf Green),0.02,2
+Green Tea,Wuzhen Green,0.02,2
+Green Tea,Dongting Biluochun,0.0,3
+Green Tea,Lu'an Guapian,0.0,3
+Oolong Tea,Oriental Beauty (Dong Fang Mei Ren),0.7,1
+Oolong Tea,Da Hong Pao (Big Red Robe),0.65,2
+Oolong Tea,Ruby Red Oolong,0.65,2
+Oolong Tea,Rou Gui (Cinnamon),0.6,3
+Oolong Tea,Shuixian Shuixian,0.6,3
+Oolong Tea,Tie Luo Han (Iron Arhat),0.6,3
+Oolong Tea,Shui Xian (Water Sprite),0.55,4
+Oolong Tea,Shui Jin Gui,0.55,4
+Oolong Tea,Shui Jin Gui (Golden Water Turtle),0.55,4
+Oolong Tea,Mi Lan Xiang Dancong,0.5,5
+Oolong Tea,Phoenix Dancong (Mi Lan Xiang),0.5,5
+Oolong Tea,Bai Ji Guan (White Cockscomb),0.5,5
+Oolong Tea,Huang Zhi Xiang Dancong,0.5,5
+Oolong Tea,Qi Lan Xiang Dancong,0.5,5
+Oolong Tea,Ya Shi Xiang (Duck Shit Aroma),0.5,5
+Oolong Tea,Ya Shi Xiang Dancong,0.45,6
+Oolong Tea,Bu Zhi Chun,0.45,6
+Oolong Tea,Zhi Lan Xiang (Orchid Fragrance),0.45,6
+Oolong Tea,Muzha Tie Guan Yin,0.4,7
+Oolong Tea,Tie Guan Yin Classic,0.35,8
+Oolong Tea,Zhangping Shuixian,0.35,8
+Oolong Tea,Dong Ding Oolong,0.3,9
+Oolong Tea,Ben Shan,0.3,9
+Oolong Tea,Da Ye Oolong,0.3,9
+Oolong Tea,Tie Guan Yin (Iron Goddess),0.25,10
+Oolong Tea,Huangjin Gui,0.25,10
+Oolong Tea,Mao Xie,0.25,10
+Oolong Tea,Alishan High Mountain Oolong,0.2,11
+Oolong Tea,Shan Lin Xi,0.2,11
+Oolong Tea,Huang Jin Gui (Golden Osmanthus),0.2,11
+Oolong Tea,Da Yu Ling,0.18,12
+Oolong Tea,Lishan High Mountain Oolong,0.18,12
+Oolong Tea,Nantou Baozhong,0.15,13
+Oolong Tea,Wenshan Baozhong,0.15,13
+Pu'er Tea,Menghai Shou Pu'er,1.0,1
+Pu'er Tea,Lincang Shou Pu'er,1.0,1
+Pu'er Tea,Lao Banzhang Ripe,0.85,2
+Pu'er Tea,Menghai 7572,0.85,2
+Pu'er Tea,Nuoxiang Pu'er,0.85,2
+Pu'er Tea,Yiwu Sheng Pu'er,0.15,3
+Pu'er Tea,Jingmai Gushu,0.12,4
+Pu'er Tea,Lao Banzhang Sheng Pu'er,0.12,4
+Pu'er Tea,Yiwu Gushu,0.12,4
+Pu'er Tea,Bulang Mountain Sheng Pu'er,0.12,4
+Pu'er Tea,Menghai 8582,0.12,4
+Pu'er Tea,Menghai Raw,0.12,4
+Pu'er Tea,Nannuo Mountain Sheng Pu'er,0.12,4
+Pu'er Tea,Xigui Sheng,0.12,4
+Pu'er Tea,Bingdao Sheng,0.1,5
+Pu'er Tea,Menghai 7542,0.1,5
+Scented Tea,Rose Black Tea,0.95,1
+Scented Tea,Chrysanthemum Pu'er,0.85,2
+Scented Tea,Gui Hua Oolong (Osmanthus Oolong),0.3,3
+Scented Tea,Osmanthus Oolong,0.3,3
+Scented Tea,Magnolia Oolong,0.3,3
+Scented Tea,Jasmine Silver Needle,0.08,4
+Scented Tea,Jasmine Dragon Pearls,0.05,5
+Scented Tea,Jasmine Snow Buds,0.05,5
+Scented Tea,Lotus Green Tea,0.03,6
+Scented Tea,Jasmine Dragon Pearl,0.02,7
+Scented Tea,Jasmine Yin Hao,0.02,7
+White Tea,Aged Fuding White Tea,0.15,1
+White Tea,Fuding Shoumei,0.12,2
+White Tea,Gong Mei (Tribute Eyebrow),0.12,2
+White Tea,Shou Mei (Longevity Eyebrow),0.12,2
+White Tea,Yue Guang Bai,0.12,2
+White Tea,Yue Guang Bai (Moonlight White),0.12,2
+White Tea,Bai Mudan (White Peony),0.1,3
+White Tea,Gong Mei,0.1,3
+White Tea,Taimu Shan Baimudan,0.1,3
+White Tea,Bai Hao Yin Zhen (Silver Needle),0.08,4
+White Tea,Cangling Baicha,0.08,4
+White Tea,Zhenghe Silver Needle,0.08,4
+Yellow Tea,Weishan Maojian,0.12,1
+Yellow Tea,Junshan Yinzhen,0.1,2
+Yellow Tea,Huoshan Huangya,0.1,2
+Yellow Tea,Mengding Huangya,0.1,2
